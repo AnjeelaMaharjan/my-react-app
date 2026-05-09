@@ -1,0 +1,19 @@
+.string-lab {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.string-input {
+  padding: 0.6rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.string-result {
+  font-family: monospace;
+  background: #f1f5f9;
+  padding: 0.5rem;
+  border-radius: 4px;
+  word-break: break-all;
+}

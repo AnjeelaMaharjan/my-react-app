@@ -1,0 +1,74 @@
+header {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.form {
+  display: flex; /* Enables flexbox for child elements */
+ 
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+.uploadfile-class{
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid #2d1ff7;
+  border-radius: 5px;
+  font-size: 16px;
+}
+.uploadfile-class .upload-icon{
+width: 30px;
+height:30px;
+display: flex;
+align-items: start;
+
+
+}
+.uploadfile-class .upload-button{
+  background-color: #15700d;
+  color: #ccc;
+  height: 45px;
+  width: 140px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+}
+.upload-button h4{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.upload-button{
+  display: flex;
+  padding-left: 20px;
+}
+
+
+

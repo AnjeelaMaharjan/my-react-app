@@ -1,0 +1,44 @@
+.counter-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem;
+  background: #ffffff;
+  border-radius: 16px;
+  gap: 1.5rem;
+}
+
+.counter-value {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin: 0;
+}
+
+.counter-btns {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-counter {
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-inc {
+  background: #6366f1;
+  color: white;
+}
+
+.btn-dec {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.btn-counter:hover {
+  transform: scale(1.05);
+}
