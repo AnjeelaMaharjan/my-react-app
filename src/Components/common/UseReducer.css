@@ -39,6 +39,10 @@
   color: #991b1b;
 }
 
-.btn-reducer:hover {
-  filter: brightness(0.95);
+.btn-add:hover {
+  background: #bbf7d0;
+}
+
+.btn-sub:hover {
+  background: #fecaca;
 }

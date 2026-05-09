@@ -39,6 +39,10 @@
   color: #475569;
 }
 
-.btn-counter:hover {
-  transform: scale(1.05);
+.btn-inc:hover {
+  background: #4338ca;
+}
+
+.btn-dec:hover {
+  background: #e2e8f0;
 }
